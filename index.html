@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Credit Tracker</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+    <!-- Libraries -->
+    <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>CYBER<span class="highlight">TRACK</span></span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-view="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-item" data-view="courses">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Courses</span>
+                </button>
+                <button class="nav-item" data-view="remaining">
+                    <i class="fa-solid fa-circle-half-stroke"></i>
+                    <span>Remaining</span>
+                </button>
+                <button class="nav-item" data-view="semester">
+                    <i class="fa-solid fa-calendar-day"></i>
+                    <span>Semester</span>
+                </button>
+                <button class="nav-item" data-view="upload">
+                    <i class="fa-solid fa-file-arrow-up"></i>
+                    <span>Upload Data</span>
+                </button>
+                <button class="nav-item" data-view="settings">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="avatar">S</div>
+                    <div class="details">
+                        <span class="name">Student</span>
+                        <span class="role">Cyber Security</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="page-title">
+                    <h1 id="page-title">Dashboard</h1>
+                    <p id="page-subtitle">Welcome back, Cyber Specialist</p>
+                </div>
+                <div class="top-actions">
+                    <div class="credit-summary-pill" id="total-credits-pill">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span id="total-credits-value">0</span> / <span id="total-required-value">0</span> Credits
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-area" id="app-root">
+                <!-- Dynamic Content will be injected here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="assets/js/app.js"></script>
+</body>
+
+</html>
